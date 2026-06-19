@@ -8,7 +8,7 @@ Currently learning and building around:
 
 - CUDA kernels: Softmax, RMSNorm, GEMM, FlashAttention
 - LLM inference: KV Cache, continuous batching, vLLM
-- GPU programming frameworks: Triton and TileLang
+- GPU programming frameworks: CUDA and TileLang
 - C++ systems programming
 
 ## Featured Projects
