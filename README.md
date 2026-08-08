@@ -1,55 +1,33 @@
-# Hi, I'm cc
+<h1 align="center">cc</h1>
 
-- Email: [chenyucang223@gmail.com](mailto:chenyucang223@gmail.com)
+<p align="center">
+  AI Infrastructure &nbsp;&middot;&nbsp; GPU Programming &nbsp;&middot;&nbsp; LLM Inference
+</p>
 
-I'm an undergraduate student building and learning around **AI infrastructure**, **GPU programming**, and **LLM inference systems**.
+<p align="center">
+  <a href="mailto:chenyucang223@gmail.com">chenyucang223@gmail.com</a>
+</p>
 
-My current focus is the path from kernels to inference engines:
+---
 
-- CUDA kernels and GPU operator optimization
-- LLM inference: KV Cache, continuous batching, scheduling, and vLLM-style serving
-- Hardware backends and framework integration
-- C++ / Python systems programming
+I'm an undergraduate focused on the systems behind efficient AI: from GPU kernels and hardware backends to inference engines and serving infrastructure.
 
-## Featured Projects
+I care about understanding how these systems work end to end, then turning that understanding into implementations that are measurable, reproducible, and useful.
 
-### [vLLM Kunlun](https://github.com/cc-c122/vLLM-Kunlun)
+## Focus
 
-A community-maintained vLLM hardware plugin for running vLLM on Kunlun XPU.
+`CUDA` &nbsp; `Triton` &nbsp; `TileLang` &nbsp; `C++` &nbsp; `Python`
 
-It explores hardware-pluggable inference backends, model support, framework integration, and deployment documentation for LLM serving beyond the default GPU stack.
+- **GPU kernels:** operator implementation, correctness, profiling, and optimization
+- **LLM inference:** KV cache, scheduling, continuous batching, and memory management
+- **Inference infrastructure:** hardware backends, framework integration, and serving systems
 
-Docs: [vllm-kunlun.readthedocs.io](https://vllm-kunlun.readthedocs.io/en/latest/)
+## Currently
 
-### [TileLang Remote Autotuning Agent](https://github.com/cc-c122/TileLang-Remote-Autotuning-Agent)
+- Working on hardware-pluggable LLM inference with vLLM and Kunlun XPU
+- Exploring reproducible autotuning workflows for GPU kernels
+- Building inference components from kernels upward to understand the full stack
 
-A safe and reproducible autotuning agent for TileLang kernel samples.
+## Engineering Interests
 
-It generates candidate kernels from a constrained search space, runs correctness and benchmark commands locally or through SSH, records every trial, and saves the best-seen kernel with auditable results.
-
-### [AI Inference Lab](https://github.com/cc-c122/AI-Inference-Lab)
-
-A learning lab for LLM inference internals.
-
-It connects a mini LLaMA-style decoder, CUDA Transformer kernels, and a mini vLLM-style serving system with prefill/decode, continuous batching, request scheduling, and paged KV cache blocks.
-
-### [CUDA Kernels](https://github.com/cc-c122/CUDA-kernels)
-
-A learning repo for implementing and optimizing common deep learning kernels such as Softmax, RMSNorm, GEMM, and FlashAttention-related building blocks.
-
-### [MioHTTPServer](https://github.com/cc-c122/MioHTTPServer)
-
-A C++17 HTTP/1.1 server project for practicing Linux networking, epoll, non-blocking I/O, thread pools, and RAII.
-
-### [AI PR Reviewer](https://github.com/cc-c122/AI-PR-Reviewer)
-
-An AI-assisted pull request review tool that fetches GitHub PR context, combines static analysis signals with an AI/mock model, and generates structured review findings.
-
-## What I'm Working Toward
-
-I use GitHub to document my learning process through small but concrete systems:
-
-- implementing model internals instead of only calling APIs
-- understanding GPU kernels through correctness checks and benchmarks
-- connecting low-level operators to higher-level inference serving
-- building developer tools that make engineering workflows more repeatable
+Performance engineering, systems programming, developer tooling, and the boundary between machine learning frameworks and accelerator hardware.
