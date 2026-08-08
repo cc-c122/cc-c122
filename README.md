@@ -24,7 +24,6 @@ I care about understanding how these systems work end to end, then turning that 
 
 ## Currently
 
-- Working on hardware-pluggable LLM inference with vLLM and Kunlun XPU
 - Exploring reproducible autotuning workflows for GPU kernels
 - Building inference components from kernels upward to understand the full stack
 
